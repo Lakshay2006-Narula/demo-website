@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annual Maintenance Contract - Satva Group</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* --- Basic Page Setup --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9; /* Light grey background for the page */
+        }
+
+        /* --- Container to center content --- */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* --- Global Section Padding --- */
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        /* --- Global Section Heading Style --- */
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #333;
+            margin: 0 0 10px 0;
+        }
+
+        .section-title .sub-heading {
+            font-size: 16px;
+            font-weight: 600;
+            color: #E91E63; /* Theme's accent pink/magenta */
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- 1. Hero Section Styling (matches the image) --- */
+        .hero-section {
+            background-color: #fff;
+            /* Using a subtle gradient to mimic the background shapes */
+            background-image: radial-gradient(circle at 10% 20%, rgba(233, 30, 99, 0.05), transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(103, 58, 183, 0.05), transparent 40%);
+            overflow: hidden; /* Ensures gradients don't overflow */
+        }
+
+        .hero-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap; /* Allows stacking on mobile */
+        }
+
+        .hero-text {
+            flex-basis: 50%; /* Takes up 50% of the width */
+            min-width: 300px; /* Prevents it from getting too small */
+            padding-right: 30px;
+            box-sizing: border-box; /* Ensures padding is included in width */
+        }
+
+        .hero-image {
+            flex-basis: 45%; /* Takes up 45% */
+            min-width: 300px;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: #333; /* Dark text color */
+            line-height: 1.2;
+            margin: 0 0 20px 0;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            color: #777; /* Lighter grey for description */
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        /* Button Style (like "Free Quote") */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px; /* Fully rounded */
+            transition: all 0.3s ease;
+            color: #fff;
+            background-color: #E91E63;
+            border: 2px solid #E91E63;
+        }
+        
+        .btn:hover {
+            background-color: #d81b60;
+            border-color: #d81b60;
+            transform: translateY(-2px); /* Slight lift on hover */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+
+        /* --- 2. Services Section Styling --- */
+        .services-section {
+            background-color: #fff;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: #fff;
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .service-card .icon {
+            font-size: 48px;
+            color: #E91E63;
+            margin-bottom: 25px;
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 15px;
+            color: #777;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* --- 3. Call to Action (CTA) Section --- */
+        .cta-section {
+            background-color: #E91E63;
+            /* Gradient overlay like the theme's style */
+            background-image: linear-gradient(90deg, #E91E63 0%, #c2185b 100%);
+            color: #fff;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 0 0 20px 0;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 0 0 30px 0;
+            opacity: 0.9;
+        }
+
+        /* Inverted button for CTA */
+        .btn-inverted {
+            background-color: #fff;
+            color: #E91E63;
+            border-color: #fff;
+        }
+
+        .btn-inverted:hover {
+            background-color: #f4f4f4;
+            color: #c2185b;
+            border-color: #f4f4f4;
+        }
+
+        /* --- Responsive Design for Mobile --- */
+        @media (max-width: 991px) {
+            .hero-row {
+                flex-direction: column; /* Stack columns vertically */
+            }
+
+            .hero-text {
+                padding-right: 0;
+                margin-bottom: 40px;
+                text-align: center; /* Center text on mobile */
+                flex-basis: 100%;
+            }
+
+            .hero-image {
+                flex-basis: 100%;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+
+            .cta-section h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-section section-padding">
+        <div class="container">
+            <div class="hero-row">
+                
+                <div class="hero-text">
+                    <span class="sub-heading">Satva Group Enterprises</span>
+                    <h1>Annual Maintenance Contract (AMC)</h1>
+                    <p>
+                        We offer comprehensive Annual Maintenance Contracts, providing you with 
+                        scheduled repair and maintenance for both hardware and software. 
+                        Ensure the longevity and optimal performance of your IT assets.
+                    </p>
+                    <a href="#contact" class="btn">Secure Your IT Assets</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="templates/Gemini_Generated_Image_g4ewlig4ewlig4ew.png" alt="Annual Maintenance Contract">
+                    </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-heading">Reliable Support</span>
+                <h2>Comprehensive Hardware & Software Maintenance</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Hardware Repair & Servicing</h3>
+                    <p>Preventative maintenance and expert repairs for all your computer hardware.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Support & Updates</h3>
+                    <p>Ensuring your software runs smoothly with regular updates, troubleshooting, and optimization.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Proactive Problem Solving</h3>
+                    <p>Identify and resolve potential issues before they impact your business operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section section-padding" id="contact">
+        <div class="container">
+            <h2>Looking for Assured IT Performance?</h2>
+            <p>
+                Invest in an Annual Maintenance Contract for peace of mind and uninterrupted operations.
+            </p>
+            <a href="mailto:7atvaenterprise@gmail.com" class="btn btn-inverted">Get Your AMC Quote</a>
+        </div>
+    </section>
+
+</body>
+</html>
